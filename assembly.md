@@ -1,9 +1,16 @@
-assembly instructions here
+**Assembly instructions.**<br><br>
+Take your copy of PCB<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s1.jpg)
+Take power source, screws, piece of plastic as dielectric spacer, plastic spacers to screws<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s2.jpg)
+Put it all together<br>
+Hint: this step allows you to hold PCB vertically without external devices. It's handly to solder some components.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s3.jpg)
+Take resistors
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s4.jpg)
+Insert the resistors through the board. Bend the leads slightly to hold resistors in place.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s5.jpg)
+Solder it in place. Trim the leads.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s6.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s7.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s8.jpg)
