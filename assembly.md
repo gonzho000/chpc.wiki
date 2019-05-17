@@ -1,16 +1,16 @@
 **Assembly instructions.**<br><br>
-Take your copy of PCB<br>
+1. Your copy of PCB<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s1.jpg)
-Take power source, screws, piece of plastic as dielectric spacer, plastic spacers to screws<br>
+2. Power source with piece of plastic as dielectric spacer and screws with plastic spacers: Put it all together<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s2.jpg)
-Put it all together<br>
-Hint: this step allows you to hold PCB vertically without external devices. It's handly to solder some components.
+3. Hint: this step allows you to hold PCB vertically without external devices. It's handly to solder some components.<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s3.jpg)
-Take resistors
+4. Resistors<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s4.jpg)
-Insert the resistors through the board. Bend the leads slightly to hold resistors in place.
+5. Insert the resistors through the board. Bend the leads slightly to hold resistors in place.<br>
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s5.jpg)
-Solder it in place. Trim the leads.
+Solder it in place. Trim the leads.<br>
+6. RS485, DS18B20, EEV, i2c and inputs connectors
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s6.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s7.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s8.jpg)
