@@ -40,9 +40,7 @@ Hint: 7805 case must be slightly over the PCB if you do not use any spacers.
 16. Add alloy to PCB like below.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s19.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s20.jpg)
-<br>
-<br> 
-Finaly, soldering completed and the fruits of labor looks like this:<br> 
+Finaly, soldering is completed and the fruits of labor should looks like this:<br> 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s21.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s22.jpg)
 Add some wiring<br> 
