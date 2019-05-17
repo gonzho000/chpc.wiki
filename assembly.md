@@ -39,12 +39,13 @@ Hint: 7805 case must be slightly over the PCB if you do not use any spacers.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s18.jpg)
 16. Add alloy to PCB like below.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s19.jpg)
-![](https://github.com/gonzho000/chpc/blob/master/docs/as_s20.jpg)
 Finaly, soldering is completed and the fruits of labor should looks like this:<br> 
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s20.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s21.jpg)
+Add power source wiring<br> 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s22.jpg)
-Add some wiring<br> 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s23.jpg)
+Mount display module (optional).
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s24.jpg)
 Thats all, now you can mount and use it. !!! Remember about high volage !!!
 
