@@ -1,1 +1,28 @@
 assembly instructions here
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s1.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s2.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s3.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s4.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s5.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s6.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s7.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s8.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s9.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s10.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s11.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s12.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s13.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s14.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s15.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s16.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s17.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s18.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s19.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s20.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s21.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s22.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s23.jpg)
+![](https://github.com/gonzho000/chpc/blob/master/docs/as_s24.jpg)
+Thats all, now you can mount and use it. !!! Remember about high volage !!!
+
+
