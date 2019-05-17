@@ -14,7 +14,7 @@ Solder it in place. Trim the leads. Other through-hole components soldering can 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s6.jpg)
 7. Capatitors and IC 817
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s7.jpg)
-Hint: remember that points at IC and at PCB must be on same place.
+Hint: remember that points at IC and at PCB must be on same pin.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s8.jpg)
 8. Short Prot.4 Prot.5 and IG with wires.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s9.jpg)
@@ -23,7 +23,7 @@ Hint: remember that points at IC and at PCB must be on same place.
 Hint: remember about markup on board, case and IC itself.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s11.jpg)
 10. 2.54 female connectors to Arduino and rs-485.
-Hint: if you do not have needed headers you can trim a large header into pieces (more info: youtube)
+Hint: if you do have only large header you can trim it into custom sizes.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s12.jpg)
 11. Put headers to pins as shown below, insert into CHPC and solder it. 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s13.jpg)
@@ -40,12 +40,12 @@ Hint: 7805 case must be slightly over the PCB if you do not use any spacers.
 16. Add alloy to PCB like below.
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s19.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s20.jpg)
-<Br>
-<Br> 
-Finaly, soldering completed and the fruits of labor looks like this:
+<br>
+<br> 
+Finaly, soldering completed and the fruits of labor looks like this:<br> 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s21.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s22.jpg)
-Add some wiring
+Add some wiring<br> 
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s23.jpg)
 ![](https://github.com/gonzho000/chpc/blob/master/docs/as_s24.jpg)
 Thats all, now you can mount and use it. !!! Remember about high volage !!!
